@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .exper,
+        .exper th,
+        .exper td {
+            border: 1px solid black;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            padding: 15px;
+        }
+    </style>
+     
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 style="color: #0f7a95; text-align: center;">Jone Doe Portfolio</h1>
+    <h4 style="color: #1189a7; text-align: center;">Professional Web Developer</h4>
+    <h2 style="color:  #0f7a95">About Me </h2>
+    <div>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fugit nihil quibusdam quae cupiditate aliquam dicta
+        asperiores tempora obcaecati. Reiciendis consequuntur suscipit animi voluptatem, quas necessitatibus quibusdam
+        eligendi aliquid dolores Lorem ipsum dolor sit amet consectetur adipisicing elit. Iure fugiat corrupti impedit
+        accusantium quidem quasi quae ducimus adipisci facere sunt.libero!
+    </div>
+    <h2 style="background-color: #377e90;">skills</h2>
+
+    <ul>
+        <li><a style="color: #2cbcdf;" href="">HTML</a></li>
+        <li><a style="color: #2cbcdf;" href="">css</a></li>
+        <li><a style="color: #2cbcdf;" href="">JavaScript</a></li>
+        <li><a style="color: #2cbcdf;" href="">React.Js</a></li>
+        <li><a style="color: #2cbcdf;" href="">Angular</a></li>
+    </ul>
+
+    <h2 style="color: #0f7a95;  ">Experience Timeline</h2>
+
+
+    <table class="exper" style=" width: 100%;">
+        <caption>Professional Experience Overview</caption>
+        <tr style="background-color: #0f7a95; color:#fff ; ">
+            <th>Company</th>
+            <th>Logo</th>
+            <th>Role</th>
+            <th>Key Acvievements</th>
+            <th>Dates</th>
+        </tr>
+        <td rowspan="2">TechCorp Solution</td>
+        <td rowspan="2"><img src="imgs/logo1.png" alt="..." width="100px "> </td>
+        <td> Senior Full Stack Developer</td>
+        <td>
+            <ul>
+                <li>Lead develovment of scalable applications</li>
+                <li>Mentor jonior developers and ensure code quality</li>
+                <li>Architect scalable backend services</li>
+            </ul>
+        </td>
+
+        <td>Jan 2023-persent</td>
+
+
+        <tr>
+            <td>Full Stack Developer</td>
+            <td>
+                <ul>
+                    <li>Lead develovment of scalable applications</li>
+                    <li>Mentor jonior developers and ensure code quality</li>
+                    <li>Architect scalable backend services</li>
+                </ul>
+            </td>
+            <td>2021-2023</td>
+        </tr>
+
+
+        <tr>
+            <td>Digital Agency Pro</td>
+            <td> <img src="imgs/logo2.svg" alt="" width="100px"></td>
+            <td>Front Developer</td>
+            <td>
+                <ul>
+                    <li>Lead develovment of scalable applications</li>
+                    <li>Mentor jonior developers and ensure code quality</li>
+                    <li>Architect scalable backend services</li>
+                </ul>
+            </td>
+            <td>2019-2020</td>
+        </tr>
+
+        <tr>
+            <td>Web Desigen Studio</td>
+            <td> <img src="imgs/logo3.png" alt="" width="100px"></td>
+            <td>Junior Web Developer</td>
+            <td>
+                <ul>
+                    <li>Lead develovment of scalable applications</li>
+                    <li>Mentor jonior developers and ensure code quality</li>
+                    <li>Architect scalable backend services</li>
+                </ul>
+            </td>
+            <td>2019-2020</td>
+        </tr>
+
+
+        <tr>
+            <td colspan="5">Total Experience: 5+years in web development</td>
+        </tr>
+
+
+    </table>
+
+
+    <h2 style="color:  #0f7a95">Contact Me</h2>
+    <p>feel free to Lorem ipsum dolor sit amet. Lorem ipsum dolor sit.</p>
+
+    <form action="/action_page.php">
+        <fieldset style=" display: inline;">
+            <legend>Personal Information </legend>
+
+            <table>
+                <tr>
+                    <td><label for="fname">First Name : </label></td>
+
+                    <td>
+                        <input type="text" id="fname" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="lname">Last Name : </label></td>
+
+                    <td>
+                        <input type="text" id="lname" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="mail">Email address : </label></td>
+
+                    <td>
+                        <input type=" email" id="mail" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="phone">Phone Number : </label></td>
+
+                    <td>
+                        <input type="text" id="phone">
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="date"> Preferred Meeting Date : </label></td>
+
+                    <td>
+                        <input type="date" id="date">
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="time"> Pest Time To Contact : </label></td>
+
+                    <td>
+                        <input type="time" id="time">
+                    </td>
+                </tr>
+
+
+            </table>
+
+
+
+        </fieldset>
+    </form>
+    <form style="margin-top: 10px;" action="/action_page.php">
+        <fieldset style=" display: inline;">
+            <legend>Projects Datails </legend>
+
+            <table>
+                <tr>
+                    <td><label for="P_type">Project Type : </label></td>
+
+                    <td>
+                        <input type="text" id="P_type" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="P_desc">Project Description : </label></td>
+
+                    <td>
+                        <input type="text" id="P_desc" required>
+                    </td>
+                </tr>
+
+            </table>
+
+            <label for="">Budget Range :</label>
+            <br><br>
+
+            <input type="radio" id="5000" name="budget" value="under-5">
+            <label for="5000"> Under $5,000</label><br>
+
+            <input type="radio" id="10000" name="budget" value="5-10">
+            <label for="10000"> $5,000 - $10,000</label><br>
+
+            <input type="radio" id="25000" name="budget" value="10-25">
+            <label for="25000"> $10,000 - $25,000</label><br>
+
+            <input type="radio" id="over" name="budget" value="over-25">
+            <label for="over"> Over $25,000</label><br>
+
+
+            <label for=""> Services Required (check all that apply) : </label>
+            <br><br>
+
+            <input type="checkbox" id="ui" name="ui/ux" value="ui/ux">
+            <label for="ui"> UI/UX Design</label><br>
+
+            <input type="checkbox" id="front" name="frontend" value="frontend">
+            <label for="front"> Frontend Development</label><br>
+
+            <input type="checkbox" id="Back" name="Backend" value="Backend">
+            <label for="Back"> Backend Development</label><br>
+
+            <input type="checkbox" id="host" name="host" value="host">
+            <label for="host"> Hosting & Development</label><br>
+
+            <input type="checkbox" id="main" name="main" value="main">
+            <label for="main"> Maintenance & Support</label><br>
+            <br><br>
+            <label for="source">How did you hear about me ?</label>
+            <br><br>
+            <select id="source" name="source">
+                <option value="Linkedin">linkedin</option>
+                <option value="facebook">facebook</option>
+                <option value="twitter">twitter</option>
+
+            </select>
+        </fieldset>
+        <br><br>
+        <button style="background-color:#0f7a95; color: #fff;">send massege</button>
+        <button style="background-color: brown; color: #fff;">clear form</button>
+    </form>
+
+
+</body>
+
+</html>
