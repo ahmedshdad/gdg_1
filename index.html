@@ -17,7 +17,7 @@
             padding: 15px;
         }
     </style>
-     
+
     <title>Document</title>
 </head>
 
@@ -194,55 +194,71 @@
                         <input type="text" id="P_desc" required>
                     </td>
                 </tr>
+                <tr>
+                    <td colspan="2"><label for="">Budget Range :</label>
+                        <br><br>
 
+                        <input type="radio" id="5000" name="budget" value="under-5">
+                        <label for="5000"> Under $5,000</label><br>
+
+                        <input type="radio" id="10000" name="budget" value="5-10">
+                        <label for="10000"> $5,000 - $10,000</label><br>
+
+                        <input type="radio" id="25000" name="budget" value="10-25">
+                        <label for="25000"> $10,000 - $25,000</label><br>
+
+                        <input type="radio" id="over" name="budget" value="over-25">
+                        <label for="over"> Over $25,000</label><br>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2"><label for=""> Services Required (check all that apply) : </label>
+                        <br><br>
+
+                        <input type="checkbox" id="ui" name="ui/ux" value="ui/ux">
+                        <label for="ui"> UI/UX Design</label><br>
+
+                        <input type="checkbox" id="front" name="frontend" value="frontend">
+                        <label for="front"> Frontend Development</label><br>
+
+                        <input type="checkbox" id="Back" name="Backend" value="Backend">
+                        <label for="Back"> Backend Development</label><br>
+
+                        <input type="checkbox" id="host" name="host" value="host">
+                        <label for="host"> Hosting & Development</label><br>
+
+                        <input type="checkbox" id="main" name="main" value="main">
+                        <label for="main"> Maintenance & Support</label>
+                        
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2"> <label for="source">How did you hear about me ?</label>
+                        <br><br>
+                        <select id="source" name="source">
+                            <option value="Linkedin">linkedin</option>
+                            <option value="facebook">facebook</option>
+                            <option value="twitter">twitter</option>
+
+                        </select>
+                    </td>
+                </tr>
             </table>
 
-            <label for="">Budget Range :</label>
-            <br><br>
-
-            <input type="radio" id="5000" name="budget" value="under-5">
-            <label for="5000"> Under $5,000</label><br>
-
-            <input type="radio" id="10000" name="budget" value="5-10">
-            <label for="10000"> $5,000 - $10,000</label><br>
-
-            <input type="radio" id="25000" name="budget" value="10-25">
-            <label for="25000"> $10,000 - $25,000</label><br>
-
-            <input type="radio" id="over" name="budget" value="over-25">
-            <label for="over"> Over $25,000</label><br>
 
 
-            <label for=""> Services Required (check all that apply) : </label>
-            <br><br>
 
-            <input type="checkbox" id="ui" name="ui/ux" value="ui/ux">
-            <label for="ui"> UI/UX Design</label><br>
 
-            <input type="checkbox" id="front" name="frontend" value="frontend">
-            <label for="front"> Frontend Development</label><br>
 
-            <input type="checkbox" id="Back" name="Backend" value="Backend">
-            <label for="Back"> Backend Development</label><br>
 
-            <input type="checkbox" id="host" name="host" value="host">
-            <label for="host"> Hosting & Development</label><br>
 
-            <input type="checkbox" id="main" name="main" value="main">
-            <label for="main"> Maintenance & Support</label><br>
-            <br><br>
-            <label for="source">How did you hear about me ?</label>
-            <br><br>
-            <select id="source" name="source">
-                <option value="Linkedin">linkedin</option>
-                <option value="facebook">facebook</option>
-                <option value="twitter">twitter</option>
 
-            </select>
         </fieldset>
         <br><br>
-        <button style="background-color:#0f7a95; color: #fff;">send massege</button>
-        <button style="background-color: brown; color: #fff;">clear form</button>
+        <button style="background-color:#0f7a95; color: #fff;">Send Massege</button>
+        <button style="background-color: brown; color: #fff;">Clear Form</button>
     </form>
 
 
